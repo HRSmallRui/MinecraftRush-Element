@@ -12,12 +12,23 @@ config_version=5
 
 config/name="MinecraftRush-Element"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://uimvrbjoh2k2"
+config/windows_native_icon="res://Assets/icon_256x256.ico"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[file_customization]
+
+folder_colors={
+"res://Assets/": "green",
+"res://Assets/Images/UIs/": "teal",
+"res://Configs/": "purple",
+"res://Savs/": "orange",
+"res://Scripts/": "gray"
+}
 
 [physics]
 
