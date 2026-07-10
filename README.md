@@ -1,2 +1,4 @@
 # MinecraftRush-Element
-Originally planned as a DLC-exclusive side mode featuring turn-based combat (inspired by Honkai: Star Rail), it grew too large to stay as an add-on. Rebuilt from scratch in Godot as its own project.
+《MinecraftRush-Element》（MRE） 是一款基于《MinecraftRush》（MR）世界观打造的独立衍生作品。其核心玩法最初是前作DLC规划中的一项额外拓展玩法，定位为类《崩坏：星穹铁道》的回合制战斗体验。
+
+然而随着设计不断深入，这套战斗系统的体量与复杂度迅速膨胀，远超DLC附加内容的承载极限。与其做减法，我选择让它彻底独立——舍弃前作的塔防框架，改用 Godot 引擎 将所有内容从零重构，把曾经的一个DLC额外模式，做成一款完整的回合制RPG独立作品。
